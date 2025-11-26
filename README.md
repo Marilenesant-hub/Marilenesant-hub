@@ -1,16 +1,38 @@
-## Hi there 👋
+![photo_2025-11-26_12-10-02](https://github.com/user-attachments/assets/99850f73-067e-429a-9f52-7179c8883e10)
 
-<!--
-**Marilenesant-hub/Marilenesant-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Olá, eu sou Marilene!
 
-Here are some ideas to get you started:
+## 🚀 Sobre mim
+- 🌱 Estudando **Java, Power BI e Inteligência Artificial**
+- 💻 Apaixonada por tecnologia e educação
+- 📫 Contato: **rosilenesantanadeoliveira5@gmail.com**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tecnologias que uso
+!Java
+!Power BI
+!MySQL
+!Python
+
+---
+
+## 📊 Estatísticas do GitHub
+!Marilene GitHub stats
+
+!Top Langs
+
+---
+
+## 🌐 Conecte-se comigo
+!LinkedIn https://www.linkedin.com/in/marilene-santana46111122/
+
+
+---
+
+
+
+
+
+
+
