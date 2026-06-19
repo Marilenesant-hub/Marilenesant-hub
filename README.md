@@ -1,4 +1,4 @@
-![photo_2025-11-26_12-10-02](https://github.com/user-attachments/assets/99850f73-067e-429a-9f52-7179c8883e10)
+(https://github.com/user-attachments/assets/99850f73-067e-429a-9f52-7179c8883e10)
 
 # 👋 Olá, eu sou Marilene!
 
@@ -28,6 +28,10 @@
 
 ### ☁️ Escola da Nuvem
 certificado.png
+
+<img width="1039" height="759" alt="1000138375" src="https://github.com/user-attachments/assets/fb635914-0986-41c7-b77d-7927f445e665" />
+![photo_2025-11-26_12-10-02]
+
 
 
 
