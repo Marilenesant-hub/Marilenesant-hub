@@ -24,6 +24,13 @@
 
 ---
 
+## 🎓 Certificados
+
+### ☁️ Escola da Nuvem
+certificado.png
+
+
+
 ## 🌐 Conecte-se comigo
 !LinkedIn https://www.linkedin.com/in/marilene-santana46111122/
 
