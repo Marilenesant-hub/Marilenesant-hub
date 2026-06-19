@@ -1,4 +1,5 @@
-(https://github.com/user-attachments/assets/99850f73-067e-429a-9f52-7179c8883e10)
+<img width="1280" height="717" alt="1000138394" src="https://github.com/user-attachments/assets/1b46300a-45ec-408d-8e2b-9e6037706d86" />
+
 
 
 # 👋 Olá, eu sou Marilene!
