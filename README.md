@@ -5,17 +5,14 @@
 # 👋 Olá, eu sou Marilene!
 
 ## 🚀 Sobre mim
-- 🌱 Estudando **Java, Power BI e Inteligência Artificial**
+- 🌱 Estudando **AWS RESTART**
 - 💻 Apaixonada por tecnologia e educação
 - 📫 Contato: **rosilenesantanadeoliveira5@gmail.com**
 
 ---
 
 ## 🛠️ Tecnologias que uso
-!Java
-!Power BI
-!MySQL
-!Python
+AWS
 
 ---
 
