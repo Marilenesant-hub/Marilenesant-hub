@@ -1,4 +1,5 @@
-<img width="1280" height="717" alt="1000138394" src="https://github.com/user-attachments/assets/1b46300a-45ec-408d-8e2b-9e6037706d86" />
+<img width="1740" height="544" alt="image_cd883f89" src="https://github.com/user-attachments/assets/9343ca16-bece-4c15-a017-e44226786871" />
+
 
 <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="aaacdc85-df02-46b0-a840-458f1af65fe6" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
 
