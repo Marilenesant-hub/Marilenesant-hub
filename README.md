@@ -1,5 +1,14 @@
 <img width="1280" height="717" alt="1000138394" src="https://github.com/user-attachments/assets/1b46300a-45ec-408d-8e2b-9e6037706d86" />
 
+<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="aaacdc85-df02-46b0-a840-458f1af65fe6" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+
+<img width="600" height="600" alt="aws-re-start-graduate" src="https://github.com/user-attachments/assets/37420248-4f72-43e4-9b7c-7c371eae7d0a" />
+
+
+<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="de39d1eb-310a-4429-b95f-219808914565" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+
+<img width="600" height="600" alt="aws-certified-cloud-practitioner" src="https://github.com/user-attachments/assets/b23ef44e-c42d-4f2c-af29-b121f0a908d6" />
+
 
 
 # 👋 Olá, eu sou Marilene!
